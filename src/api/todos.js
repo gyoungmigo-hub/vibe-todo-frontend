@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:5000/todos'
+const API_BASE = `${import.meta.env.VITE_API_URL}/todos`
 
 async function request(url, options) {
   const res = await fetch(url, options)
